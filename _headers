@@ -1,0 +1,8 @@
+/sitios/*
+  X-Robots-Tag: noindex
+
+/404.html
+  X-Robots-Tag: noindex
+
+/assets/*
+  Cache-Control: public, max-age=2592000
